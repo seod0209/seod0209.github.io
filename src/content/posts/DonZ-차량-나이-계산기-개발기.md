@@ -76,7 +76,7 @@ const humanAge = Math.max(16, humanAgeBase + accidentAdjustment(input.accidents)
 ### 6. 다국어·SEO·분석
 
 - 기기 언어를 보고 ko/en/ja/zh/ar 5개 언어로 보여준다. 아랍어는 RTL 레이아웃까지 맞췄다. 하드코딩된 문자열은 전부 번역 파일로 뺐다.
-- 언어별 URL, hreflang, 페이지별 메타데이터, 사이트맵 같은 SEO 작업은 [DonZ #3](/posts/DonZ를-만들며-3-만들고-나니-검색에-안-나왔다)에 따로 정리했다.
+- 언어별 URL, hreflang, 페이지별 메타데이터, 사이트맵 같은 SEO 작업은 [만들고 나니 검색에 안 나왔다](/posts/만들고-나니-검색에-안-나왔다)에 따로 정리했다.
 - GA 이벤트로 진단 버튼 클릭, 화면 전환, 입력 필드 단위 이탈을 본다.
 
 ### 7. 배포
@@ -125,4 +125,4 @@ Vercel로 배포하고, 프로덕션 배포에서만 분석 이벤트를 보내�
 - 진단 임계값: `src/app/report-constants.ts`, 다음 점검 안내: `src/app/report-utils.ts`
 - 공유: `src/lib/share.ts`(base64url 인코딩·범위 검증), `src/lib/result-url.ts`(`replaceState`로 주소 맞추기)
 - 웹뷰 대응: `src/lib/copy-link.ts`(클립보드 폴백)
-- 다국어·SEO: [DonZ를 만들며 #3](/posts/DonZ를-만들며-3-만들고-나니-검색에-안-나왔다)
+- 다국어·SEO: [만들고 나니 검색에 안 나왔다](/posts/만들고-나니-검색에-안-나왔다)

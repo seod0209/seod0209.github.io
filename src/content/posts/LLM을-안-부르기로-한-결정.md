@@ -1,5 +1,5 @@
 ---
-title: "DonZ를 만들며 #1 — LLM을 안 부르기로 한 결정: 핵심 분류가 60개뿐이라서"
+title: "LLM을 안 부르기로 한 결정: 핵심 분류가 60개뿐이라서"
 date: 2026-08-29
 categories: ["아키텍처"]
 tags: ["LLM", "사주", "일주", "deterministic", "비용", "개인정보", "Next.js"]
