@@ -1,6 +1,6 @@
 ---
 title: "DonZ 차량 나이 계산기 개발기: 내 차는 사람으로 치면 몇 살일까"
-date: 2026-08-31
+date: 2026-09-13
 categories: ["Project"]
 tags: ["Next.js", "React", "TypeScript", "vanilla-extract", "i18n", "OG Image", "side project"]
 ---

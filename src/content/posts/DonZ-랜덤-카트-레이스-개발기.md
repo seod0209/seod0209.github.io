@@ -1,6 +1,6 @@
 ---
 title: "DonZ 랜덤 카트 레이스 개발기: 30초 미니게임에 리더보드 붙이기"
-date: 2026-09-04
+date: 2026-09-13
 categories: ["Project"]
 tags: ["Canvas", "Game Loop", "Firestore", "Next.js", "Route Handler", "side project"]
 ---
